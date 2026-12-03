@@ -1,0 +1,20 @@
+# Install once:  python3 -m pip install -r dev-requirements.txt && pre-commit install
+# Run on demand: pre-commit run --all-files
+repos:
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: v8.30.0
+    hooks:
+      - id: gitleaks            # blocks commits that contain secrets (keys, tokens, passwords)
+
+  - repo: https://github.com/PyCQA/bandit
+    rev: 1.9.4
+    hooks:
+      - id: bandit              # every rule on every Python file; accepted findings carry an
+        args: ["-c", "pyproject.toml", "--severity-level", "low"]   # inline "# nosec Bxxx # reason"
+
+  - repo: https://github.com/semgrep/pre-commit
+    rev: v1.186.0
+    hooks:
+      - id: semgrep             # IronPeak's own rules (Day 7): fail the commit on a match
+        args: ["--config", "semgrep-rules/ironpeak.yml", "--error", "--metrics=off", "--quiet"]
+        exclude: ^semgrep-rules/

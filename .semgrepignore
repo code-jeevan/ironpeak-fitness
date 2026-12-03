@@ -1,0 +1,5 @@
+# Replaces Semgrep's defaults, which silently skip tests/. Tests are code we ship and must be scanned.
+venv/
+.venv/
+kiranalink-orders-service/
+days/
