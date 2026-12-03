@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block body %}
+<div class="card card-register">
+  <h2>Join IronPeak Fitness</h2>
+  <p class="muted">Create your member account to access gyms and personal training.</p>
+
+  {% if error %}
+    <div class="err-box">{{ error }}</div>
+  {% endif %}
+
+  <form method="post" action="/register">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+
+    <label for="full_name"><strong>Full Name</strong></label>
+    <input id="full_name" name="full_name" type="text" placeholder="e.g. Priya Sharma" required autofocus>
+
+    <label for="username"><strong>Username</strong></label>
+    <input id="username" name="username" type="text" placeholder="Unique username" pattern="[a-zA-Z0-9._-]+" title="Alphanumeric, dots, hyphens and underscores only" required>
+
+    <label for="password"><strong>Password</strong></label>
+    <input id="password" name="password" type="password" minlength="12" maxlength="128" placeholder="At least 12 characters" required>
+
+    <label for="phone"><strong>Mobile Number</strong></label>
+    <input id="phone" name="phone" type="tel" pattern="[0-9]{10}" placeholder="10-digit Indian mobile number" title="Please enter a valid 10-digit mobile number" required>
+
+    <button class="btn-block-lg" type="submit">Complete Registration (Monthly Plan)</button>
+  </form>
+
+  <p class="muted foot-links">
+    Already a member? <a class="link" href="/login">Sign in here</a>
+  </p>
+</div>
+{% endblock %}

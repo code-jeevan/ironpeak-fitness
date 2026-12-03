@@ -1,0 +1,11 @@
+[tool.bandit]
+# Bandit configuration used by the pre-commit hook and CI.
+exclude_dirs = ["venv", ".venv", "kiranalink-orders-service"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["tests"]
+
+[tool.bandit.assert_used]
+# B101 is a false positive in pytest: assert IS the test mechanism and tests never run with -O.
+skips = ["*/tests/*.py"]

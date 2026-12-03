@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IronPeak Fitness &ndash; Secure Portal</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='app.css') }}">
+</head>
+<body>
+  <header>
+    <div class="brand">Iron<span>Peak</span> Fitness</div>
+    <div class="user-nav">
+      {% if user %}
+        <span>{{ user.name }}</span>
+        <span class="role-badge">{{ user.role }}</span>
+        <a class="logout-link" href="/account">Account</a>
+        <form class="logout-form" method="post" action="/logout">
+          <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+          <button type="submit" class="logout-link">Logout</button>
+        </form>
+      {% endif %}
+    </div>
+  </header>
+  <main>
+    {% block body %}{% endblock %}
+  </main>
+  <div class="security-notice">
+    IronPeak Fitness &middot; Hardened for DPDP Act 2023 & OWASP ASVS 5.0 Compliance
+  </div>
+</body>
+</html>

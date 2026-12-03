@@ -1,0 +1,84 @@
+{"ts": "2026-12-02T18:44:11", "ip": "127.0.0.1", "user_id": null, "method": "GET", "path": "/login", "status": 200, "event": "request"}
+{"ts": "2026-12-02T18:49:01", "ip": "127.0.0.1", "user_id": null, "method": "GET", "path": "/login", "status": 200, "event": "request"}
+{"ts": "2026-12-02T18:49:01", "ip": "127.0.0.1", "user_id": null, "method": "POST", "path": "/login", "status": 200, "event": "login", "username": "' OR 1=1 --", "result": "failure"}
+{"ts": "2026-12-02T18:49:01", "ip": "127.0.0.1", "user_id": null, "method": "GET", "path": "/login", "status": 200, "event": "request"}
+{"ts": "2026-12-02T18:49:01", "ip": "127.0.0.1", "user_id": null, "method": "GET", "path": "/api/v1/members/3", "status": 401, "event": "request"}
+{"ts": "2026-12-02T18:57:32", "ip": "127.0.0.1", "user_id": null, "method": "GET", "path": "/login", "status": 200, "event": "request"}
+{"ts": "2026-12-02T18:57:32", "ip": "127.0.0.1", "user_id": null, "method": "POST", "path": "/login", "status": 200, "event": "login", "username": "' OR 1=1 --", "result": "failure"}
+{"ts": "2026-12-02T18:57:32", "ip": "127.0.0.1", "user_id": null, "method": "GET", "path": "/login", "status": 200, "event": "request"}
+{"ts": "2026-12-02T18:57:32", "ip": "127.0.0.1", "user_id": null, "method": "GET", "path": "/api/v1/members/3", "status": 401, "event": "request"}
+{"ts": "2026-12-02T22:58:43", "ip": "127.0.0.1", "user_id": null, "method": "GET", "path": "/login", "status": 200, "event": "request"}
+{"ts": "2026-12-02T22:58:44", "ip": "127.0.0.1", "user_id": null, "method": "POST", "path": "/login", "status": 200, "event": "login", "username": "' OR 1=1 --", "result": "failure"}
+{"ts": "2026-12-02T22:58:44", "ip": "127.0.0.1", "user_id": null, "method": "GET", "path": "/login", "status": 200, "event": "request"}
+{"ts": "2026-12-02T22:58:44", "ip": "127.0.0.1", "user_id": null, "method": "GET", "path": "/api/v1/members/3", "status": 401, "event": "request"}
+{"ts": "2026-12-02T22:59:09", "ip": "127.0.0.1", "user_id": null, "method": "GET", "path": "/", "status": 302, "event": "request"}
+{"ts": "2026-12-02T22:59:09", "ip": "127.0.0.1", "user_id": null, "method": "GET", "path": "/login", "status": 200, "event": "request"}
+{"ts": "2026-12-02T22:59:10", "ip": "127.0.0.1", "user_id": null, "method": "GET", "path": "/favicon.ico", "status": 404, "event": "request"}
+{"ts": "2026-12-02T22:59:54", "ip": "127.0.0.1", "user_id": null, "method": "POST", "path": "/login", "status": 403, "event": "login", "username": "' OR 1=1 --", "result": "failure"}
+{"ts": "2026-12-02T22:59:59", "ip": "127.0.0.1", "user_id": null, "method": "GET", "path": "/", "status": 302, "event": "request"}
+{"ts": "2026-12-02T22:59:59", "ip": "127.0.0.1", "user_id": null, "method": "GET", "path": "/login", "status": 200, "event": "request"}
+{"ts": "2026-12-02T23:02:20", "ip": "127.0.0.1", "user_id": null, "method": "GET", "path": "/login", "status": 200, "event": "request"}
+{"ts": "2026-12-02T23:02:20", "ip": "127.0.0.1", "user_id": null, "method": "POST", "path": "/login", "status": 200, "event": "login", "username": "' OR 1=1 --", "result": "failure"}
+{"ts": "2026-12-02T23:02:20", "ip": "127.0.0.1", "user_id": null, "method": "GET", "path": "/login", "status": 200, "event": "request"}
+{"ts": "2026-12-02T23:02:20", "ip": "127.0.0.1", "user_id": null, "method": "GET", "path": "/api/v1/members/3", "status": 401, "event": "request"}
+{"ts": "2026-12-02T23:02:20", "ip": "127.0.0.1", "user_id": null, "method": "GET", "path": "/login", "status": 200, "event": "request"}
+{"ts": "2026-12-02T23:02:20", "ip": "127.0.0.1", "user_id": null, "method": "POST", "path": "/login", "status": 302, "event": "login", "username": "rahul", "result": "success"}
+{"ts": "2026-12-02T23:02:20", "ip": "127.0.0.1", "user_id": 3, "method": "GET", "path": "/", "status": 302, "event": "request"}
+{"ts": "2026-12-02T23:02:20", "ip": "127.0.0.1", "user_id": 3, "method": "GET", "path": "/member", "status": 200, "event": "request"}
+{"ts": "2026-12-02T23:02:20", "ip": "127.0.0.1", "user_id": 3, "method": "POST", "path": "/goals", "status": 403, "event": "request"}
+{"ts": "2026-12-02T23:29:24", "ip": "127.0.0.1", "user_id": null, "method": "POST", "path": "/login", "status": 403, "event": "login", "username": "Rahul", "result": "failure"}
+{"ts": "2026-12-02T23:29:28", "ip": "127.0.0.1", "user_id": null, "method": "GET", "path": "/", "status": 302, "event": "request"}
+{"ts": "2026-12-02T23:29:28", "ip": "127.0.0.1", "user_id": null, "method": "GET", "path": "/login", "status": 200, "event": "request"}
+{"ts": "2026-12-02T23:29:34", "ip": "127.0.0.1", "user_id": null, "method": "POST", "path": "/login", "status": 302, "event": "login", "username": "rahul", "result": "success"}
+{"ts": "2026-12-02T23:29:34", "ip": "127.0.0.1", "user_id": 3, "method": "GET", "path": "/", "status": 302, "event": "request"}
+{"ts": "2026-12-02T23:29:34", "ip": "127.0.0.1", "user_id": 3, "method": "GET", "path": "/member", "status": 200, "event": "request"}
+{"ts": "2026-12-02T23:29:37", "ip": "127.0.0.1", "user_id": 3, "method": "GET", "path": "/account", "status": 200, "event": "request"}
+{"ts": "2026-12-02T23:29:58", "ip": "127.0.0.1", "user_id": 3, "method": "GET", "path": "/account", "status": 200, "event": "request"}
+{"ts": "2026-12-02T23:40:34", "ip": "127.0.0.1", "user_id": null, "method": "GET", "path": "/login", "status": 200, "event": "request"}
+{"ts": "2026-12-02T23:40:34", "ip": "127.0.0.1", "user_id": null, "method": "POST", "path": "/login", "status": 200, "event": "login", "username": "' OR 1=1 --", "result": "failure"}
+{"ts": "2026-12-02T23:40:34", "ip": "127.0.0.1", "user_id": null, "method": "GET", "path": "/login", "status": 200, "event": "request"}
+{"ts": "2026-12-02T23:40:34", "ip": "127.0.0.1", "user_id": null, "method": "GET", "path": "/api/v1/members/3", "status": 401, "event": "request"}
+{"ts": "2026-12-02T23:40:34", "ip": "127.0.0.1", "user_id": null, "method": "GET", "path": "/login", "status": 200, "event": "request"}
+{"ts": "2026-12-02T23:40:35", "ip": "127.0.0.1", "user_id": null, "method": "POST", "path": "/login", "status": 302, "event": "login", "username": "rahul", "result": "success"}
+{"ts": "2026-12-02T23:40:35", "ip": "127.0.0.1", "user_id": 3, "method": "GET", "path": "/", "status": 302, "event": "request"}
+{"ts": "2026-12-02T23:40:35", "ip": "127.0.0.1", "user_id": 3, "method": "GET", "path": "/member", "status": 200, "event": "request"}
+{"ts": "2026-12-02T23:40:35", "ip": "127.0.0.1", "user_id": 3, "method": "POST", "path": "/goals", "status": 403, "event": "request"}
+{"ts": "2026-12-03T00:01:41", "ip": "127.0.0.1", "user_id": null, "method": "GET", "path": "/login", "status": 200, "event": "request"}
+{"ts": "2026-12-03T00:01:41", "ip": "127.0.0.1", "user_id": null, "method": "POST", "path": "/login", "status": 200, "event": "login", "username": "' OR 1=1 --", "result": "failure"}
+{"ts": "2026-12-03T00:01:41", "ip": "127.0.0.1", "user_id": null, "method": "GET", "path": "/login", "status": 200, "event": "request"}
+{"ts": "2026-12-03T00:01:41", "ip": "127.0.0.1", "user_id": null, "method": "GET", "path": "/api/v1/members/3", "status": 401, "event": "request"}
+{"ts": "2026-12-03T00:01:41", "ip": "127.0.0.1", "user_id": null, "method": "GET", "path": "/login", "status": 200, "event": "request"}
+{"ts": "2026-12-03T00:01:41", "ip": "127.0.0.1", "user_id": null, "method": "POST", "path": "/login", "status": 302, "event": "login", "username": "rahul", "result": "success"}
+{"ts": "2026-12-03T00:01:41", "ip": "127.0.0.1", "user_id": 3, "method": "GET", "path": "/", "status": 302, "event": "request"}
+{"ts": "2026-12-03T00:01:41", "ip": "127.0.0.1", "user_id": 3, "method": "GET", "path": "/member", "status": 200, "event": "request"}
+{"ts": "2026-12-03T00:01:41", "ip": "127.0.0.1", "user_id": 3, "method": "POST", "path": "/goals", "status": 403, "event": "request"}
+{"ts": "2026-12-03T00:11:41", "ip": "127.0.0.1", "user_id": null, "method": "POST", "path": "/logout", "status": 403, "event": "request"}
+{"ts": "2026-12-03T00:11:42", "ip": "127.0.0.1", "user_id": null, "method": "GET", "path": "/", "status": 302, "event": "request"}
+{"ts": "2026-12-03T00:11:42", "ip": "127.0.0.1", "user_id": null, "method": "GET", "path": "/login", "status": 200, "event": "request"}
+{"ts": "2026-12-03T00:11:43", "ip": "127.0.0.1", "user_id": null, "method": "GET", "path": "/register", "status": 200, "event": "request"}
+{"ts": "2026-12-03T00:12:15", "ip": "127.0.0.1", "user_id": null, "method": "POST", "path": "/register", "status": 200, "event": "request"}
+{"ts": "2026-12-03T00:12:40", "ip": "127.0.0.1", "user_id": null, "method": "POST", "path": "/register", "status": 302, "event": "request"}
+{"ts": "2026-12-03T00:12:40", "ip": "127.0.0.1", "user_id": null, "method": "GET", "path": "/login", "status": 200, "event": "request"}
+{"ts": "2026-12-03T00:12:57", "ip": "127.0.0.1", "user_id": null, "method": "POST", "path": "/login", "status": 200, "event": "login", "username": "jeevan", "result": "failure"}
+{"ts": "2026-12-03T00:13:09", "ip": "127.0.0.1", "user_id": null, "method": "POST", "path": "/login", "status": 302, "event": "login", "username": "jeevan", "result": "success"}
+{"ts": "2026-12-03T00:13:09", "ip": "127.0.0.1", "user_id": 6, "method": "GET", "path": "/", "status": 302, "event": "request"}
+{"ts": "2026-12-03T00:13:09", "ip": "127.0.0.1", "user_id": 6, "method": "GET", "path": "/member", "status": 200, "event": "request"}
+{"ts": "2026-12-03T00:13:13", "ip": "127.0.0.1", "user_id": 6, "method": "GET", "path": "/account", "status": 200, "event": "request"}
+{"ts": "2026-12-03T00:13:27", "ip": "127.0.0.1", "user_id": 6, "method": "POST", "path": "/account/sessions/revoke", "status": 302, "event": "request"}
+{"ts": "2026-12-03T00:13:27", "ip": "127.0.0.1", "user_id": 6, "method": "GET", "path": "/account", "status": 200, "event": "request"}
+{"ts": "2026-12-03T00:13:30", "ip": "127.0.0.1", "user_id": 6, "method": "GET", "path": "/account", "status": 200, "event": "request"}
+{"ts": "2026-12-03T00:13:31", "ip": "127.0.0.1", "user_id": 6, "method": "POST", "path": "/logout", "status": 302, "event": "request"}
+{"ts": "2026-12-03T00:13:31", "ip": "127.0.0.1", "user_id": null, "method": "GET", "path": "/login", "status": 200, "event": "request"}
+{"ts": "2026-12-03T00:16:11", "ip": "127.0.0.1", "user_id": null, "method": "POST", "path": "/login", "status": 302, "event": "login", "username": "coach.vikas", "result": "success"}
+{"ts": "2026-12-03T00:16:12", "ip": "127.0.0.1", "user_id": null, "method": "GET", "path": "/mfa", "status": 200, "event": "request"}
+{"ts": "2026-12-03T00:16:17", "ip": "127.0.0.1", "user_id": null, "method": "POST", "path": "/logout", "status": 302, "event": "request"}
+{"ts": "2026-12-03T00:16:17", "ip": "127.0.0.1", "user_id": null, "method": "GET", "path": "/login", "status": 200, "event": "request"}
+{"ts": "2026-12-03T11:30:49", "ip": "127.0.0.1", "user_id": null, "method": "GET", "path": "/login", "status": 200, "event": "request"}
+{"ts": "2026-12-03T11:30:49", "ip": "127.0.0.1", "user_id": null, "method": "POST", "path": "/login", "status": 200, "event": "login", "username": "' OR 1=1 --", "result": "failure"}
+{"ts": "2026-12-03T11:30:49", "ip": "127.0.0.1", "user_id": null, "method": "GET", "path": "/login", "status": 200, "event": "request"}
+{"ts": "2026-12-03T11:30:49", "ip": "127.0.0.1", "user_id": null, "method": "GET", "path": "/api/v1/members/3", "status": 401, "event": "request"}
+{"ts": "2026-12-03T11:30:49", "ip": "127.0.0.1", "user_id": null, "method": "GET", "path": "/login", "status": 200, "event": "request"}
+{"ts": "2026-12-03T11:30:49", "ip": "127.0.0.1", "user_id": null, "method": "POST", "path": "/login", "status": 302, "event": "login", "username": "rahul", "result": "success"}
+{"ts": "2026-12-03T11:30:49", "ip": "127.0.0.1", "user_id": 3, "method": "GET", "path": "/", "status": 302, "event": "request"}
+{"ts": "2026-12-03T11:30:49", "ip": "127.0.0.1", "user_id": 3, "method": "GET", "path": "/member", "status": 200, "event": "request"}
+{"ts": "2026-12-03T11:30:49", "ip": "127.0.0.1", "user_id": 3, "method": "POST", "path": "/goals", "status": 403, "event": "request"}
